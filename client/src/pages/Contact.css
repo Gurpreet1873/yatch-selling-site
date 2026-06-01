@@ -1,0 +1,137 @@
+.contact-page {
+  min-height: 100vh;
+  padding: 120px 40px 80px;
+  background: linear-gradient(
+    180deg,
+    #0b1c2d 0%,
+    #102a43 100%
+  );
+}
+
+.contact-header {
+  max-width: 700px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.contact-header h1 {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 14px;
+}
+
+.contact-header p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 16px;
+}
+
+/* ================= FORM ================= */
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #0b1c2d;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Button */
+
+.contact-btn {
+  width: 100%;
+  padding: 14px;
+  background: #0b1c2d;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  opacity: 0.9;
+}
+
+/* Button animations */
+
+.btn,
+.contact-btn {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.btn:hover,
+.contact-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Focus states */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #0b1c2d;
+  box-shadow: 0 0 0 2px rgba(11, 28, 45, 0.15);
+}
+
+/* ================= RTL FIX (ARABIC) ================= */
+
+html[dir="rtl"] .contact-form {
+  direction: rtl;
+}
+
+/* Headings stay centered */
+html[dir="rtl"] .contact-header {
+  text-align: center;
+}
+
+/* Labels align right */
+html[dir="rtl"] .form-group label {
+  text-align: right;
+}
+
+/* Inputs & selects spacing */
+html[dir="rtl"] .form-group input,
+html[dir="rtl"] .form-group textarea,
+html[dir="rtl"] .form-group select {
+  text-align: right;
+  padding-right: 18px;
+  padding-left: 14px;
+}
+
+/* Fix dropdown arrow & option visibility */
+html[dir="rtl"] .form-group select {
+  background-position: left 14px center;
+}
+
+/* Extra breathing room so Arabic text never clips */
+html[dir="rtl"] .contact-form {
+  padding-right: 44px;
+  padding-left: 36px;
+}
